@@ -1,0 +1,37 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ঝাঁকাও: ভূমিকম্পে কোন বিল্ডিং আগে পড়ে?</title><meta name="description" content="একই ভূমিকম্প, তিন রকম বিল্ডিং। নিজে ঝাঁকিয়ে দেখুন। শেখার জন্য, আসল বিল্ডিংয়ের পরীক্ষা না।">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M9 4h14l-3 24H6z' fill='%23d8402f'/%3E%3C/svg%3E">
+<meta property="og:title" content="একই ভূমিকম্প, তিন বিল্ডিং। কোনটা আগে পড়বে?"><meta property="og:description" content="নিজে ঝাঁকিয়ে দেখুন। ফ্রি, ফোনেও চলে। শেখার জন্য সহজ মডেল।">
+<meta property="og:type" content="website"><meta property="og:url" content="https://noobhasan.github.io/bhumikompo/"><meta property="og:image" content="https://noobhasan.github.io/bhumikompo/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}html,body{height:100%;overflow:hidden;background:#f3c9a5;font-family:"Baloo Da 2","Kohinoor Bangla","Noto Sans Bengali",sans-serif;color:#1d2433;user-select:none;-webkit-user-select:none}
+canvas#c{position:fixed;inset:0;width:100%;height:100%;touch-action:none}
+#top{position:fixed;left:0;right:0;top:0;padding:calc(10px + env(safe-area-inset-top)) 14px 0;display:flex;gap:10px;align-items:flex-start;pointer-events:none}
+#msg{background:#1d2433;color:#fff;border-radius:14px;padding:8px 16px;font-size:19px;font-weight:600;line-height:1.35;max-width:560px}
+#msg b{color:#ffc93d}#wave{margin-left:auto;width:220px;height:54px;background:#1d2433;border-radius:14px;flex:none}
+.tag{position:fixed;transform:translate(-50%,0);text-align:center;pointer-events:none;width:150px}
+.tag .n{display:inline-block;background:#fff;border-radius:10px;padding:3px 11px;font-weight:700;font-size:17px;line-height:1.3;box-shadow:0 2px 0 #0002}
+.tag .s{display:block;width:fit-content;margin:5px auto 0;border-radius:9px;padding:1px 10px;font-weight:600;font-size:15px;color:#fff;background:#2c8a57}
+.tag.pick .n{background:#ffc93d}
+#ui{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fffaf2;display:flex;gap:10px 18px;align-items:end;justify-content:center;flex-wrap:wrap;box-shadow:0 -3px 0 #0001}
+.g span{display:block;font-size:14px;font-weight:600;color:#6a6255;margin-bottom:2px}.g div{display:flex;background:#eee3d2;border-radius:11px;padding:3px}
+button{font:inherit;border:0;cursor:pointer;color:inherit}.g button{background:none;padding:5px 12px;border-radius:9px;font-size:17px;font-weight:600;min-height:38px}.g button.on{background:#1d2433;color:#fff}
+#go{background:#d8402f;color:#fff;font-size:24px;font-weight:800;padding:6px 30px;border-radius:13px;min-height:50px;box-shadow:0 4px 0 #97281c}#go:active{transform:translateY(3px);box-shadow:0 1px 0 #97281c}
+#many,#safe{background:#fff;border:2px solid #1d2433;font-size:16px;font-weight:700;padding:5px 13px;border-radius:12px;min-height:44px}
+button:disabled{opacity:.45}button:focus-visible{outline:3px solid #2867d6;outline-offset:2px}
+#safe i{font-style:normal}#foot{width:100%;text-align:center;font-size:13px;color:#6a6255;line-height:1.35}
+#panel{position:fixed;inset:0;background:#1d2433cc;display:none;align-items:center;justify-content:center;padding:16px}#panel.on{display:flex}
+#box{background:#fffaf2;border-radius:18px;padding:20px 22px;max-width:520px;width:100%;max-height:90%;overflow:auto;font-size:18px;line-height:1.45}#box h2{font-size:25px;line-height:1.25;margin-bottom:8px}#box li{margin:5px 0 5px 20px}#box small{color:#6a6255;font-size:14px;display:block;margin-top:10px}#box .x{background:#1d2433;color:#fff;padding:7px 22px;border-radius:11px;font-weight:700;margin-top:12px}
+.bar{margin:10px 0}.bar i{display:block;height:20px;border-radius:7px;background:#e6dac7;overflow:hidden}.bar i u{display:block;height:100%;background:#d8402f}
+@media(max-width:640px){#msg{font-size:16px;padding:7px 12px}#wave{width:104px;height:44px}.tag{width:112px}.tag .n{font-size:13px;padding:2px 7px}.tag .s{font-size:12px;padding:1px 7px}#ui{gap:7px 10px;padding-left:8px;padding-right:8px}.g button{padding:4px 9px;font-size:15px}.g span{font-size:12px}#go{font-size:21px;padding:5px 26px}#many,#safe{font-size:14px;padding:4px 9px}#foot{font-size:11px}}
+@media(max-width:640px){#safe i{display:none}}@media(max-height:480px){#safe i{display:none}.g button{padding:3px 8px;font-size:15px}#go{padding:4px 18px;font-size:19px;min-height:44px}#many,#safe{font-size:14px;padding:4px 9px}#ui{padding-top:5px;flex-wrap:nowrap;gap:9px}.g span,#foot{display:none}#many,#safe{white-space:nowrap}}
+body.clean #ui,body.clean #top{display:none}
+</style>  <script type="module" crossorigin src="./assets/index-DqAlLlRb.js"></script>
+</head><body><canvas id="c"></canvas>
+<div id="top"><div id="msg"></div><canvas id="wave" width="440" height="108"></canvas></div><div id="tags"></div>
+<div id="ui"><div class="g" data-k="floors"><span>কয়তলা</span><div><button data-v="3">৩</button><button data-v="6">৬</button><button data-v="10">১০</button></div></div>
+<div class="g" data-k="soft"><span>মাটি</span><div><button data-v="0">শক্ত</button><button data-v="1">নরম</button></div></div>
+<div class="g" data-k="level"><span>ঝাঁকুনি</span><div><button data-v="0">হালকা</button><button data-v="1">মাঝারি</button><button data-v="2">জোরে</button><button data-v="3">ভীষণ</button></div></div>
+<button id="go">ঝাঁকাও</button><button id="many">১০০ বার দেখুন</button><button id="safe"><i>আসল ভূমিকম্পে </i>কী করবেন</button>
+<div id="foot">শেখার জন্য সহজ মডেল। আপনার বিল্ডিং নিরাপদ কি না, এটা বলতে পারে না। নড়াচড়া ৮ গুণ বড় করে দেখানো।</div></div>
+<div id="panel"><div id="box"></div></div></body></html>
